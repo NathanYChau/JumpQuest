@@ -1,0 +1,12 @@
+Jump Quest - Changes and Additions
+
+1. Removed timer/time-based scoring
+2. Removed the score system and replaced it with a star counter (3 per level) with a counter at the top that shows (Stars: x/3)
+3. The character being just a ball was replaced with a character sprite from Kenney.nl Platformer Characters pack
+4. Other assets were replaced with sprites from Kenney.nl packs as well, such as platforms, stars, and signs.
+5. Initially I was thinking about having music in the background, but since the prompt specifically said not to, I only added sounds such as jumping, dying, collecting stars, and reaching     the goal.
+6. I added a double jump to make the jumps easier and more forgiving
+7. I also added a lives system to make falling have consequences
+8. A moving platform was added to make the game not feel too stale with just jumping
+9. Main Menu added with play and quit buttons so it is not abrupt when a player completes the game or loses all 3 lives and just warps back to the beginning
+10. Two levels implemented, in my feedback for the one-pager, I was told I did not specify how many levels I wanted, and I settled with 2
